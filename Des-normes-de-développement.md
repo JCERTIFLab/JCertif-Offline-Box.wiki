@@ -16,7 +16,7 @@ Des interfaces ou classes privées ayant une relation avec la classe publique pe
 Ex : 	public classe calculatrice { 	=> KO
 public classe Claculatrice { 	=> OK
 
-1. **Les méthodes :**
+## Les méthodes
 Les noms des attribues, méthodes et classes doivent être significatif. Leur nom devrait contenir un verbe. 
 La première lettre est obligatoirement une minuscule. 
 Si le nom est composé de plusieurs mots, la première lettre de chaque mot doit être en majuscule sans mettre de caractère underscore '_'
@@ -25,16 +25,16 @@ Les méthodes pour mettre à jour la valeur d'un champ doivent commencer par set
 Les méthodes pour créer des objets (factory) devraient commencer par new ou create
 Les méthodes de conversion devraient commencer par to suivi par le nom de la classe renvoyée à la suite de la conversion
 Ex :	
-...
+```
 Sommer() => KO
 sommer() => OK
 xyz()  => KO
 sommation() => OK
 GetValeurABSOLU	=> KO
 getValeurAbsolu() => OK 
-...
+```
 
-1. Les attributs :  
+## Les attributs 
 Les noms des attribues doivent être significatif.
 La première lettre est obligatoirement une minuscule et ne devrait pas être un caractère dollar '$' ou underscore '_' même si ceux-ci sont autorisés. 
 Pour les variables d'instances non publiques, certains recommandent de commencer par un underscore pour éviter la confusion avec le nom d'une variable fournie en paramètre d'une méthode tel que le setter.
@@ -42,10 +42,10 @@ Si le nom est composé de plusieurs mots, la première lettre de chaque mot doit
 Les noms de variables composés d'un seul caractère doivent être évités sauf pour des variables provisoires (index d'une boucle). 
 Les noms communs pour ces variables provisoires sont i, j, k, m et n pour les entiers et c, d et e pour les caractères.
 
-1. **Les constants :**
+## Les constants
 Toujours en majuscules, chaque mots est séparés par un underscore '_'. 
 Ces variables doivent obligatoirement être initialisées lors de leur déclaration.
 Ex : 
-...
+```
 static final int VAL_MIN = 0; 
-...
+```
