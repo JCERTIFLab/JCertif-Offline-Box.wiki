@@ -13,8 +13,11 @@ Le nom d'une classe peut finir par impl pour la distinguer d'une interface qu'el
 Les classes qui définissent des exceptions doivent finir par Exception.
 Un fichier ne devrait pas contenir plus de 2 000 lignes de code.
 Des interfaces ou classes privées ayant une relation avec la classe publique peuvent être rassemblées dans un même fichier. Dans ce cas, la classe publique doit être la première dans le fichier.
-Ex : 	public classe calculatrice { 	=> KO
-public classe Claculatrice { 	=> OK
+Ex : 	
+```
+public classe calculatrice {=> KO
+public classe Claculatrice {=> OK
+```
 
 ## Les méthodes
 Les noms des attribues, méthodes et classes doivent être significatif. Leur nom devrait contenir un verbe. 
