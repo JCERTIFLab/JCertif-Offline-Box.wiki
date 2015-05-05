@@ -1,4 +1,5 @@
 Le but de cette page est de proposer un ensemble de conventions et de règles pour faciliter la compréhension et donc la maintenance du code.
+
 Ces règles ne sont pas à suivre explicitement à la lettre : elles sont uniquement présentées pour inciter les développeurs à définir et à utiliser des règles dans la réalisation du code surtout dans le cadre d'un travail en équipe. Les règles proposées sont celles couramment utilisées mais elles ne sont pas des règles absolues.
 La définition de conventions et de règles est importante pour plusieurs raisons :
 * La majorité du temps passé à coder est consacrée à la maintenance évolutive et corrective d'une application
