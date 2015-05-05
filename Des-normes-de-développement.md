@@ -5,7 +5,7 @@ La définition de conventions et de règles est importante pour plusieurs raison
 * Ce n'est pas toujours, voire rarement, l'auteur du code qui effectue ces maintenances
 * ces règles facilitent la lisibilité et donc la compréhension du code
 
-1. Les Classes et interfaces :
+1. **Les Classes et interfaces :**
 Tout nom de classe ou d'interface doit commencer par une Majuscule suivie de minuscules. Si ce nom est constitué de plusieurs mots, on utilisera une majuscule pour chaque nouveau mot. L'usage du caractère tiret bas est proscrit car fatiguant la vision.
 Il faut éviter d'utiliser dans ce nom des caractères accentués qui ne sont pas toujours utilisables par tous les systèmes d'exploitation.
 Le nom de la classe ou interface doit être identique au nom du fichier dans laquelle elle déclaré.
@@ -16,7 +16,7 @@ Des interfaces ou classes privées ayant une relation avec la classe publique pe
 Ex : 	public classe calculatrice { 	=> KO
 public classe Claculatrice { 	=> OK
 
-1. Les méthodes :
+1. **Les méthodes :**
 Les noms des attribues, méthodes et classes doivent être significatif. Leur nom devrait contenir un verbe. 
 La première lettre est obligatoirement une minuscule. 
 Si le nom est composé de plusieurs mots, la première lettre de chaque mot doit être en majuscule sans mettre de caractère underscore '_'
@@ -42,7 +42,7 @@ Si le nom est composé de plusieurs mots, la première lettre de chaque mot doit
 Les noms de variables composés d'un seul caractère doivent être évités sauf pour des variables provisoires (index d'une boucle). 
 Les noms communs pour ces variables provisoires sont i, j, k, m et n pour les entiers et c, d et e pour les caractères.
 
-1. Les constants :
+1. **Les constants :**
 Toujours en majuscules, chaque mots est séparés par un underscore '_'. 
 Ces variables doivent obligatoirement être initialisées lors de leur déclaration.
 Ex : 
