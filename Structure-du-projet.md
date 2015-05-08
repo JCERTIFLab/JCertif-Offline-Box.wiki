@@ -8,6 +8,7 @@ Notre repository est formé par 4 répertoires :
 
 La liste des packages qui constituent notre application est comme suit :
 * **com.jcertif.offlinebox.config :** Contient les classes qui permettent la gestion de la configuration de notre application.
+* **com.jcertif.offlinebox.beans :** Contient les différents beans utilisés dans le projet.
 * **com.jcertif.offlinebox.rs :** Contient les classes qui proposent des services web de type rest.
 * **com.jcertif.offlinebox.storage :** Assurent la gestion de l’espace mémoire. 
 * **com.jcertif.offlinebox.web.proxy :** Assurent le fonctionnement du proxy.
